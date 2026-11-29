@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Evo Fit"
 include(":app")
- 
+include(":app:evofitnava")

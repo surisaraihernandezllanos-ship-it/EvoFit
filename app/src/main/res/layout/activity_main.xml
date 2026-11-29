@@ -8,6 +8,17 @@
     android:orientation="vertical"
     android:padding="24dp">
 
+    <ImageView
+        android:id="@+id/imgLogoEvoFit"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginBottom="14dp"
+        android:background="#171D27"
+        android:contentDescription="Logo de EvoFit"
+        android:padding="12dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo" />
+
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
